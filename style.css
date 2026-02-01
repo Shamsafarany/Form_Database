@@ -1,16 +1,17 @@
 :root{
-    --main-color: rgb(184, 32, 32);
+    --main-color: #3D0B37;
 }
 body{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    background-color: black;
-    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container1{
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
 }
 
 .form1{
@@ -24,6 +25,7 @@ body{
     max-width: 500px;
     padding: 0px 20px;
     padding-bottom: 10px;
+    border: solid black;
     
 }
 form{
@@ -52,10 +54,10 @@ input[type="submit"] {
     transition: 0.2s;
 }
 input[type="submit"]:hover{
-    background-color: rgba(198, 77, 77, 0.638);
+    background-color:  rgb(138, 100, 161);
 }
 h1{
-    color: var(--main-color);
+    color: #7ebe30;
     font-size: 3rem;
 }
 span{
@@ -67,5 +69,50 @@ span{
 span:hover{
     transform: scale(1.05);
     text-decoration: underline;
-    color: rgb(161, 100, 100);
+    color: rgb(138, 100, 161);
 }
+.sideDisplay{
+    background-color: var(--main-color);
+    color: aliceblue;
+    padding: 20px;
+}
+#newHere{
+    color: #7ebe30;
+    font-size: 1.5rem;
+}
+@media (max-width: 700px) {
+    .container1{
+        width: 100%;
+        position: relative;
+        border: solid red;
+        flex-direction: column;
+    }
+    .form1{
+        width: 80%;
+        padding-top: 100px;
+    }
+    .sideDisplay{
+        position: absolute;
+        z-index: 1;
+        top: 185px;
+        width: 80%;
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        border-bottom-right-radius: 50%;
+        border-bottom-left-radius: 50%;
+        max-width: 500px;
+        padding: 25px;
+        box-shadow: 5px 10px 25px gray;
+    }
+    #side{
+        position: relative;
+        top: -22px;
+    }
+    h1{
+        color: #7ebe30;
+        font-size: 2rem;
+        position: relative;
+        top: 20px;
+    }
+}
+
